@@ -27,12 +27,12 @@ Refreshed nightly from the live site by a GitHub Action
 (.github/workflows/readme-stats.yml). Same numbers as the bottom of the page.
 
 <!-- stats:start -->
-97 days, 09-17-2026 to 12-22-2026
+98 days, 09-17-2026 to 12-23-2026
 
 | | |
 |---|---|
-| Coverage | 79.7% (9388 of 11772 trains called ≥ 1 minute before the board · 242 called too late to count) |
-| Accuracy | 98.6% (9255 of 9388 predictions correct) |
+| Coverage | 79.9% (9536 of 11936 trains called ≥ 1 minute before the board · 247 called too late to count) |
+| Accuracy | 98.6% (9402 of 9536 predictions correct) |
 | BeatTheBoard, before departure | median 28.0 min, mean 31.8 min |
 | NJ Transit board, before departure | median 9.8 min, mean 9.1 min |
 <!-- stats:end -->
